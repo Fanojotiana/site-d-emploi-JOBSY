@@ -1,0 +1,57 @@
+/* Style global du body */
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: transparent;
+  overflow: hidden;
+}
+
+/* Conteneur de l'animation de chargement */
+.loader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 99999999;
+  background: rgba(0, 0, 0, 0.2); /* Fond semi-transparent */
+}
+
+/* Boîte contenant les éléments de l'animation */
+.box {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Style des éléments de l'animation */
+.loader span {
+  width: 10px;
+  height: 30px;
+  background: #00eaff;
+  animation: bounce 1s infinite;
+  animation-delay: calc(var(--i) * 0.1s);
+}
+.hide-loader {
+  opacity: 0;
+  transition: opacity 1s ease;
+  pointer-events: none;
+}
+
+
+/* Animation de rebond */
+@keyframes bounce {
+  0%, 100% {
+    transform: scaleY(1);
+  }
+  50% {
+    transform: scaleY(2);
+  }
+}

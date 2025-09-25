@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Formulaire Job</title>
+  <link rel="stylesheet" href="../css/bootstrap4.css">
+  <style>
+    body {
+      background: #f8f9fa;
+      padding: 40px 0;
+    }
+    .form-container {
+      background: #fff;
+      border-radius: 8px;
+      padding: 30px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <div class="form-container">
+    <h4 class="mb-4 text-center">Publier une offre</h4>
+    <form method="post">
+      <div class="form-row">
+        <div class="form-group col-md-6">
+          <label>Catégorie</label>
+          <select class="form-control" name="category" required>
+            <option value="">Sélectionner</option>
+            <option>Informatique</option>
+            <option>Marketing</option>
+          </select>
+        </div>
+        <div class="form-group col-md-6">
+          <label>Titre du poste</label>
+          <input type="text" class="form-control" name="jobtitle" required>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group col-md-6">
+          <label>Type d'emploi</label>
+          <select class="form-control" name="jobtype">
+            <option value="Full Time">Temps plein</option>
+            <option value="Part Time">Temps partiel</option>
+          </select>
+        </div>
+        <div class="form-group col-md-6">
+          <label>Salaire</label>
+          <input type="text" class="form-control" name="salarypackage" required>
+        </div>
+      </div>
+
+
+      
+
+      <div class="form-row">
+        <div class="form-group col-md-6">
+          <label>Compétences</label>
+          <input type="text" class="form-control" name="skills" required>
+        </div>
+        <div class="form-group col-md-6">
+          <label>Expérience</label>
+          <input type="text" class="form-control" name="experience" required>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group col-md-6">
+          <label>Lieu</label>
+          <input type="text" class="form-control" name="joblocation" required>
+        </div>
+        <div class="form-group col-md-6">
+          <label>Date limite</label>
+          <input type="date" class="form-control" name="jed" required>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>Description</label>
+        <textarea class="form-control" name="description" rows="4" required></textarea>
+      </div>
+
+      <div class="text-center">
+        <button type="submit" name="submit" class="btn btn-primary">Publier</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+</body>
+</html>
